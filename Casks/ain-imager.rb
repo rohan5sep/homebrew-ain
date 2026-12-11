@@ -2,7 +2,7 @@ cask "ain-imager" do
   version "3.2-0-skymap1"
   sha256 "a48e6fc937d2325302d4246650eb1b0e9aa8cd5e138b8f246e3239afef9449da"
 
-  url "https://github.com/rohan5sep/indigo_imager/releases/download/#{version}/AinImager-#{version}-arm64.dmg"
+  url "https://github.com/rohan5sep/ain-apt/releases/download/#{version}/AinImager-#{version}-arm64.dmg"
   name "Ain INDIGO Imager"
   desc "Astrophotography imaging client for the INDIGO framework"
   homepage "https://github.com/rohan5sep/indigo_imager"
