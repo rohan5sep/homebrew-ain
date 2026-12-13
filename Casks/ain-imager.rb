@@ -1,6 +1,6 @@
 cask "ain-imager" do
-  version "3.2-0-skymap1"
-  sha256 "a48e6fc937d2325302d4246650eb1b0e9aa8cd5e138b8f246e3239afef9449da"
+  version "3.2-0-skymap2"
+  sha256 "4adcbe2a5f5e945c6cfaa0938b5f8a38a8cc1ab5207442a1cf230d870f6019c7"
 
   url "https://github.com/rohan5sep/ain-apt/releases/download/#{version}/AinImager-#{version}-arm64.dmg"
   name "Ain INDIGO Imager"
@@ -8,7 +8,7 @@ cask "ain-imager" do
   homepage "https://github.com/rohan5sep/indigo_imager"
 
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "ain_imager.app"
   app "ain_viewer.app"
