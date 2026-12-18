@@ -1,6 +1,6 @@
 cask "ain-imager" do
-  version "3.2-0-skymap3"
-  sha256 "c7e068c55512112b92a79c64f54e6c1ef8e2d6d45755eb4c3468f1ca2a5811f7"
+  version "3.2-0-skymap4"
+  sha256 "0559d9215c14bbf53c3e0a8149798e111394aaea2ff1666e66463bf2322a2397"
 
   url "https://github.com/rohan5sep/ain-apt/releases/download/#{version}/AinImager-#{version}-arm64.dmg"
   name "Ain INDIGO Imager"
